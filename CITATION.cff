@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this educational Python implementation, cite the original article."
+title: "ESODA-FNN: Educational Python implementation"
+type: software
+version: 0.1.0
+authors:
+  - family-names: de Campos Souza
+    given-names: Paulo Vitor
+preferred-citation:
+  type: article
+  title: "An interpretable evolving fuzzy neural network based on self-organized direction-aware data partitioning and fuzzy logic neurons"
+  authors:
+    - family-names: de Campos Souza
+      given-names: Paulo Vitor
+    - family-names: Lughofer
+      given-names: Edwin
+    - family-names: Guimaraes
+      given-names: Augusto Junio
+  journal: Applied Soft Computing
+  volume: 112
+  year: 2021
+  doi: 10.1016/j.asoc.2021.107829
+  url: https://doi.org/10.1016/j.asoc.2021.107829

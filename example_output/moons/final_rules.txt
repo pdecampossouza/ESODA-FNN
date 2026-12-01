@@ -1,0 +1,12 @@
+R020: IF x1 is Gaussian(c=1.182, sigma=0.345) [w=0.638, influence=0.638] OR x2 is Gaussian(c=-1.122, sigma=0.294) [w=0.401, influence=0.401] THEN signed coefficient=+0.90309; support=103
+R013: IF x1 is Gaussian(c=-0.115, sigma=0.261) [w=0.024, influence=0.024] OR x2 is Gaussian(c=1.196, sigma=0.346) [w=0.523, influence=0.523] THEN signed coefficient=-0.63230; support=84
+R004: IF x1 is Gaussian(c=-0.067, sigma=0.118) [w=0.748, influence=0.748] OR x2 is Gaussian(c=-0.905, sigma=0.278) [w=0.262, influence=0.262] THEN signed coefficient=+0.61418; support=34
+R012: IF x1 is Gaussian(c=0.381, sigma=0.227) [w=0.272, influence=0.272] OR x2 is Gaussian(c=0.917, sigma=0.284) [w=0.498, influence=0.498] THEN signed coefficient=+0.15866; support=74
+R029: IF x1 is Gaussian(c=1.747, sigma=0.419) [w=0.683, influence=0.683] OR x2 is Gaussian(c=0.080, sigma=0.337) [w=0.701, influence=0.701] THEN signed coefficient=+0.85675; support=85
+R015: IF x1 is Gaussian(c=0.483, sigma=0.241) [w=0.263, influence=0.263] OR x2 is Gaussian(c=-1.402, sigma=0.282) [w=0.246, influence=0.246] THEN signed coefficient=+0.60186; support=83
+R016: IF x1 is Gaussian(c=-1.228, sigma=0.208) [w=0.038, influence=0.038] OR x2 is Gaussian(c=0.973, sigma=0.299) [w=0.727, influence=0.727] THEN signed coefficient=-2.08020; support=62
+R018: IF x1 is Gaussian(c=-1.592, sigma=0.173) [w=0.092, influence=0.092] OR x2 is Gaussian(c=0.154, sigma=0.292) [w=0.717, influence=0.717] THEN signed coefficient=-0.73068; support=38
+R003: IF x1 is Gaussian(c=-0.416, sigma=0.269) [w=0.219, influence=0.219] OR x2 is Gaussian(c=-0.297, sigma=0.210) [w=0.557, influence=0.557] THEN signed coefficient=-0.19070; support=42
+R001: IF x1 is Gaussian(c=-0.549, sigma=0.194) [w=0.794, influence=0.794] OR x2 is Gaussian(c=0.238, sigma=0.196) [w=0.246, influence=0.246] THEN signed coefficient=-1.09659; support=36
+R047: IF x1 is Gaussian(c=1.955, sigma=0.106) [w=0.713, influence=0.713] OR x2 is Gaussian(c=1.286, sigma=0.381) [w=0.455, influence=0.455] THEN signed coefficient=+2.00419; support=32
+R052: IF x1 is Gaussian(c=-1.035, sigma=0.191) [w=0.803, influence=0.803] OR x2 is Gaussian(c=-1.131, sigma=0.397) [w=0.478, influence=0.478] THEN signed coefficient=-0.25033; support=27

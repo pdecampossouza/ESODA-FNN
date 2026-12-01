@@ -1,0 +1,15 @@
+R011: IF x1 is Gaussian(c=0.660, sigma=0.258) [w=0.018, influence=0.982] AND x2 is Gaussian(c=0.034, sigma=0.168) [w=0.483, influence=0.517] THEN signed coefficient=-2.30496; support=62
+R006: IF x1 is Gaussian(c=-0.633, sigma=0.412) [w=0.389, influence=0.611] AND x2 is Gaussian(c=-0.005, sigma=0.313) [w=0.250, influence=0.750] THEN signed coefficient=+0.19660; support=66
+R010: IF x1 is Gaussian(c=-0.131, sigma=0.210) [w=0.362, influence=0.638] AND x2 is Gaussian(c=-0.578, sigma=0.390) [w=0.946, influence=0.054] THEN signed coefficient=-1.09435; support=41
+R037: IF x1 is Gaussian(c=1.798, sigma=0.341) [w=0.180, influence=0.820] AND x2 is Gaussian(c=-0.179, sigma=0.447) [w=0.136, influence=0.864] THEN signed coefficient=-2.31333; support=58
+R014: IF x1 is Gaussian(c=0.453, sigma=0.135) [w=0.476, influence=0.524] AND x2 is Gaussian(c=0.522, sigma=0.128) [w=0.565, influence=0.435] THEN signed coefficient=-0.42039; support=37
+R004: IF x1 is Gaussian(c=-0.337, sigma=0.191) [w=0.748, influence=0.252] AND x2 is Gaussian(c=0.534, sigma=0.158) [w=0.262, influence=0.738] THEN signed coefficient=-1.36563; support=50
+R036: IF x1 is Gaussian(c=0.456, sigma=0.332) [w=0.166, influence=0.834] AND x2 is Gaussian(c=-1.873, sigma=0.173) [w=0.782, influence=0.218] THEN signed coefficient=-0.37596; support=46
+R021: IF x1 is Gaussian(c=1.361, sigma=0.419) [w=0.065, influence=0.935] AND x2 is Gaussian(c=1.292, sigma=0.300) [w=0.226, influence=0.774] THEN signed coefficient=-2.12037; support=55
+R026: IF x1 is Gaussian(c=-1.342, sigma=0.304) [w=0.602, influence=0.398] AND x2 is Gaussian(c=-1.221, sigma=0.401) [w=0.060, influence=0.940] THEN signed coefficient=-1.30989; support=49
+R025: IF x1 is Gaussian(c=-1.085, sigma=0.256) [w=0.959, influence=0.041] AND x2 is Gaussian(c=1.495, sigma=0.281) [w=0.776, influence=0.224] THEN signed coefficient=+5.81432; support=22
+R027: IF x1 is Gaussian(c=0.112, sigma=0.389) [w=0.065, influence=0.935] AND x2 is Gaussian(c=1.763, sigma=0.264) [w=0.599, influence=0.401] THEN signed coefficient=-0.33424; support=37
+R038: IF x1 is Gaussian(c=-1.826, sigma=0.154) [w=0.709, influence=0.291] AND x2 is Gaussian(c=-0.459, sigma=0.385) [w=0.675, influence=0.325] THEN signed coefficient=-4.30022; support=29
+R072: IF x1 is Gaussian(c=2.837, sigma=0.179) [w=0.430, influence=0.570] AND x2 is Gaussian(c=-0.435, sigma=0.357) [w=0.203, influence=0.797] THEN signed coefficient=+0.66567; support=15
+R083: IF x1 is Gaussian(c=2.563, sigma=0.456) [w=0.010, influence=0.990] AND x2 is Gaussian(c=-1.218, sigma=0.228) [w=0.849, influence=0.151] THEN signed coefficient=+0.22649; support=20
+R069: IF x1 is Gaussian(c=1.947, sigma=0.358) [w=0.195, influence=0.805] AND x2 is Gaussian(c=-1.966, sigma=0.359) [w=0.941, influence=0.059] THEN signed coefficient=-0.01180; support=23

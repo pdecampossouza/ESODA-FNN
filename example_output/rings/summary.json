@@ -1,0 +1,22 @@
+{
+  "dataset": "rings",
+  "seed": 42,
+  "drift": "gradual",
+  "gamma": 6.0,
+  "decision_mode": "centered",
+  "search": "random",
+  "forgetting": 0.99,
+  "selected_neuron": "AND",
+  "selected_activation": "raf",
+  "sampled_ties": 3,
+  "unique_sampled": 11,
+  "search_accuracy": 0.985,
+  "pruned_training_accuracy": 0.985,
+  "initial_clouds": 15,
+  "initial_rules": 14,
+  "final_rules": 15,
+  "online_accuracy": 0.9,
+  "static_accuracy": 0.81,
+  "final_rolling_accuracy": 0.9733333333333334,
+  "covariance_cap_events": 0
+}

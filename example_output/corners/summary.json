@@ -1,0 +1,22 @@
+{
+  "dataset": "corners",
+  "seed": 42,
+  "drift": "gradual",
+  "gamma": 6.0,
+  "decision_mode": "centered",
+  "search": "random",
+  "forgetting": 0.99,
+  "selected_neuron": "NULL",
+  "selected_activation": "linear",
+  "sampled_ties": 3,
+  "unique_sampled": 11,
+  "search_accuracy": 0.94,
+  "pruned_training_accuracy": 0.94,
+  "initial_clouds": 4,
+  "initial_rules": 4,
+  "final_rules": 6,
+  "online_accuracy": 0.806,
+  "static_accuracy": 0.706,
+  "final_rolling_accuracy": 0.7866666666666666,
+  "covariance_cap_events": 0
+}
